@@ -1,0 +1,6 @@
+{
+  "name": "TaskEarn",
+  "description": "Work, Complete Tasks, Earn Money — Micro-task and freelancing marketplace connecting verified workers and clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

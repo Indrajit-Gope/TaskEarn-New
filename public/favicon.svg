@@ -1,0 +1,19 @@
+<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="te-bg" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="te-arm" x1="8" y1="18" x2="15" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#te-bg)" />
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" />
+  <rect x="19.5" y="22.4" width="3" height="4.6" rx="1.2" fill="#93C5FD" fill-opacity="0.55" />
+  <rect x="24.3" y="19.4" width="3" height="7.6" rx="1.2" fill="#93C5FD" fill-opacity="0.9" />
+  <path d="M8.6 18.2L14.2 23.8" stroke="url(#te-arm)" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M14.2 23.8L25.8 10.7" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21.0 10.5H26.0V15.5" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
